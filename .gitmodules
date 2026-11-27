@@ -10,3 +10,7 @@
 	path = study-descript
 	url = https://github.com/TrampolineZaytsev/study-descript.git
 	branch = main
+[submodule "Ясалов"]
+	path = Ясалов
+	url = https://github.com/TrampolineZaytsev/esalov.git
+	branch = main
