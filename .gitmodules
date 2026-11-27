@@ -1,0 +1,12 @@
+[submodule "BII"]
+	path = BII
+	url = https://github.com/TrampolineZaytsev/BII.git
+	branch = main
+[submodule "multimedia"]
+	path = multimedia
+	url = https://github.com/TrampolineZaytsev/multimedia.git
+	branch = main
+[submodule "study-descript"]
+	path = study-descript
+	url = https://github.com/TrampolineZaytsev/study-descript.git
+	branch = main
